@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №4 - Галерея зображень</title>
+    
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Селектор псевдокласу :first-child */
+        .image-wrapper:first-child {
+            /* Додаємо невеликий відступ лише для першого елемента */
+            margin-left: 5px;
+        }
+        
+        /* Селектор комбінатора сусідів */
+        h2 + p {
+            color: #555;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="main-title">Галерея для ЛР №4</h1>
+
+    <section>
+        <h2>🖼️ Наша Галерея Зображень</h2>
+        
+        <p>Наведіть курсор на будь-яке зображення, щоб побачити ефект збільшення та тіні.</p>
+
+        <div class="gallery-container">
+            
+            <div class="image-wrapper" data-type="nature">
+                <img src="C:\Users\user\Desktop\WEB-COURSE-2\LR4\image1.jpg" alt="Краєвид гори">
+            </div>
+
+            <div class="image-wrapper" data-type="city">
+                <img src="C:\Users\user\Desktop\WEB-COURSE-2\LR4\image2.jpg" alt="Міський пейзаж">
+            </div>
+
+            <div class="image-wrapper" data-type="nature">
+                <img src="C:\Users\user\Desktop\WEB-COURSE-2\LR4\image3.jpg" alt="Лісовий пейзаж">
+            </div>
+            
+        </div>
+    </section>
+    
+    <hr>
+
+    </body>
+</html>

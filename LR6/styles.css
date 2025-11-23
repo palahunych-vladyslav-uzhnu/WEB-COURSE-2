@@ -1,0 +1,136 @@
+
+@font-face {
+    font-family: 'CustomSerif';
+    src: url('CustomSerif.otf') format('otf'),
+         url('CustomSerif2.otf') format('otf');
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    /* Використання власного шрифту */
+    font-family: 'CustomSerif', serif; 
+    color: #333;
+    background-color: #f8f8f8;
+    padding: 20px;
+}
+
+main {
+    max-width: 700px;
+    max-width: 70ch; 
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-title {
+    /* 17. Тінь тексту */
+    text-shadow: 2px 3px 4px rgba(255, 0, 0, 0.5); 
+    color: #4CAF50;
+    /* 17. Різні розміри та насиченість */
+    font-size: 2.5em; 
+    font-weight: 900;
+    margin-bottom: 20px;
+    /* 34. clamp() для адаптивності */
+    font-size: clamp(1.8rem, 5vw, 2.5rem); 
+}
+
+.section-title {
+    color: #007bff;
+    font-size: 1.8em;
+    font-weight: 700;
+    /* 23. text-transform */
+    text-transform: uppercase; 
+    padding-top: 15px;
+}
+
+/* ... Стилі для абзаців та посилань ... */
+
+p {
+    /* 19. line-height */
+    line-height: 1.8; 
+    margin-bottom: 1.5em;
+    /* 21. text-align */
+    text-align: justify; 
+    color: #555;
+}
+
+.intro-paragraph {
+    font-style: italic;
+    /* 22. text-indent */
+    text-indent: 20px; 
+    font-size: 1.1em;
+}
+
+.fact-number {
+    font-weight: bold;
+    color: #4CAF50;
+    /* 20. letter-spacing */
+    letter-spacing: 1px; 
+}
+
+.highlighted {
+    background-color: #ffe0b2;
+    padding: 10px;
+    border-radius: 5px;
+    /* 20. word-spacing */
+    word-spacing: 5px; 
+    /* 23. font-style */
+    font-style: oblique; 
+}
+
+aside {
+    float: right;
+    width: 200px;
+    margin-left: 20px;
+    padding: 15px;
+    background-color: #e3f2fd;
+    border-left: 5px solid #007bff;
+}
+
+aside h3 {
+    text-transform: capitalize;
+}
+
+/* 25. list-style-type */
+aside ul {
+    list-style-type: '👉'; /* Кастомний маркер */
+    list-style-position: inside;
+    padding: 0;
+}
+
+aside li {
+    margin-bottom: 8px;
+}
+
+/* 26. Стилізація посилань у різних станах */
+a:link {
+    color: #007bff;
+    /* 23. text-decoration */
+    text-decoration: none; 
+}
+
+a:visited {
+    color: #795548; /* Більш приглушений колір */
+}
+
+a:hover, a:focus {
+    color: #ff9800; /* Яскравий колір при наведенні */
+    text-decoration: underline;
+    outline: none;
+}
+
+a:active {
+    color: #e91e63; /* Колір при натисканні */
+    font-weight: bold;
+}
+
+/* 27. Додавання іконки до зовнішніх посилань */
+a[href^="http"]::after {
+    content: " ↗";
+    font-size: 0.8em;
+    color: #00bcd4;
+}

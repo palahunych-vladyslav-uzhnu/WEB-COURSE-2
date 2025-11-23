@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна №2 - Розклад автобуса №20 Ужгород</title>
+    <style>
+        table {
+            border-collapse: collapse; /* З'єднує межі клітинок */
+            width: 80%;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+        caption {
+            font-weight: bold;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header style="background-color: #e0f7fa; padding: 15px; text-align: center;">
+        <h1>🚌 Розклад руху міського автобуса №20 (Ужгород)</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Таблиця: Ключові зупинки та орієнтовний час</h2>
+            <table>
+                <caption>Орієнтовний час руху автобуса №20 (Хвилини від початкової зупинки)</caption>
+                
+                <thead>
+                    <tr>
+                        <th rowspan="2">Зупинка</th>
+                        <th colspan="2">Прямий напрямок</th>
+                        <th colspan="2">Зворотний напрямок</th>
+                    </tr>
+                    <tr>
+                        <th>Час у дорозі</th>
+                        <th>Ключова</th>
+                        <th>Час у дорозі</th>
+                        <th>Ключова</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><strong>пл. Корятовича</strong></td>
+                        <td>**Початок**</td>
+                        <td>Так</td>
+                        <td>35 хв</td>
+                        <td>Ні</td>
+                    </tr>
+                    <tr>
+                        <td>Школа №17 / вул. Будителів</td>
+                        <td>06 хв</td>
+                        <td>Ні</td>
+                        <td>08 хв</td>
+                        <td>Ні</td>
+                    </tr>
+                    <tr>
+                        <td>Переїзд (вул. Гагаріна)</td>
+                        <td>10 хв</td>
+                        <td>Ні</td>
+                        <td>10 хв</td>
+                        <td>Ні</td>
+                    </tr>
+                    <tr>
+                        <td>Магазин "Браво"</td>
+                        <td>28 хв</td>
+                        <td>Ні</td>
+                        <td>17 хв</td>
+                        <td>Ні</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Речовий ринок</strong></td>
+                        <td colspan="2" style="background-color: #c8e6c9;">**Кінцева: 30 хв**</td>
+                        <td colspan="2" style="background-color: #ffcdd2;">**Зворотна кінцева: 20 хв**</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="5" style="text-align: right; font-style: italic;">Час руху є орієнтовним і може змінюватися.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>Деталізація зупинок (Прямий напрямок)</h2>
+            <ul style="list-style-type: square;">
+                <li>**Початок:** вул. Технічна (4 хв)</li>
+                <li>Школа №17 (6 хв)</li>
+                <li>вул. Тичини (8 хв)</li>
+                <li>
+                    <strong>Важливий пересадковий вузол:</strong>
+                    <ol>
+                        <li>Школа №20 (12 хв)</li>
+                        <li>пл. Корятовича (15 хв)</li>
+                        <li>Капітанський місток (19 хв)</li>
+                    </ol>
+                </li>
+                <li>вул. Митна (20 хв)</li>
+                <li>вул. Льва Толстого (2 хв)</li>
+                <li>пл. Шандора Петефі (4 хв)</li>
+                <li>Механічний завод (13 хв)</li>
+                <li>Електродвигун (15 хв)</li>
+                <li>**Кінець:** Речовий ринок (18 хв)</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer style="background-color: #e0f7fa; padding: 10px; font-size: small; text-align: center; margin-top: 20px;">
+        <p>Лабораторна робота №2.</p>
+    </footer>
+
+</body>
+</html>
